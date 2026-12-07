@@ -4,7 +4,7 @@ An interactive coffee maker storefront inspired by the Keurig shopping experienc
 
 ## Live Website
 
-**Website:** `PASTE_YOUR_WEBSITE_LINK_HERE`
+**Website:** `https://in-info-web4.luddy.indianapolis.iu.edu/~ccucuiet/N315/final/`
 
 ## Project Overview
 
